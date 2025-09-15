@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="kk">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Safari-style Page</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+          sans-serif;
+        background: #1c1c1e;
+        color: white;
+      }
+      .time {
+        font-size: 32px;
+        font-weight: 600;
+        padding: 16px;
+      }
+      .section {
+        padding: 0 16px;
+        margin-bottom: 24px;
+      }
+      .section h2 {
+        font-size: 18px;
+        font-weight: 600;
+        margin: 12px 0;
+      }
+      .favorites {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 16px;
+      }
+      .fav {
+        width: 70px;
+        text-align: center;
+      }
+      .fav .icon {
+        width: 70px;
+        height: 70px;
+        border-radius: 14px;
+        background: #2c2c2e;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 6px;
+        font-size: 28px;
+      }
+      .fav span {
+        font-size: 14px;
+        color: #ddd;
+      }
+      .box {
+        background: #2c2c2e;
+        border-radius: 12px;
+        padding: 12px;
+        margin-top: 10px;
+        font-size: 14px;
+        color: #ccc;
+      }
+      .reading {
+        display: flex;
+        align-items: center;
+        background: #2c2c2e;
+        border-radius: 12px;
+        padding: 12px;
+        gap: 12px;
+      }
+      .reading img {
+        width: 50px;
+        height: 50px;
+        border-radius: 8px;
+        object-fit: cover;
+      }
+      .reading div {
+        display: flex;
+        flex-direction: column;
+      }
+      .reading strong {
+        color: white;
+      }
+      .searchbar {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        padding: 8px 16px;
+        background: #1c1c1e;
+        border-top: 1px solid #333;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
+      .searchbar input {
+        flex: 1;
+        padding: 10px 12px;
+        border-radius: 10px;
+        border: none;
+        background: #2c2c2e;
+        color: white;
+        font-size: 16px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="time">2:24</div>
+
+    <div class="section">
+      <h2>Favorites</h2>
+      <div class="favorites">
+        <div class="fav">
+          <div class="icon"></div>
+          <span>Apple</span>
+        </div>
+        <div class="fav">
+          <div class="icon">Y</div>
+          <span>Yandex</span>
+        </div>
+        <div class="fav">
+          <div class="icon">B</div>
+          <span>Bing</span>
+        </div>
+        <div class="fav">
+          <div class="icon">G</div>
+          <span>Google</span>
+        </div>
+        <div class="fav">
+          <div class="icon"></div>
+          <span>h</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>Privacy Report</h2>
+      <div class="box">
+        In the last seven days, Safari has prevented 2 trackers from profiling
+        you.
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>Reading List</h2>
+      <div class="reading">
+        <img
+          src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Nitric-acid-2D.png/120px-Nitric-acid-2D.png"
+          alt="Азот қышқылы"
+        />
+        <div>
+          <strong>Азот қышқылы — Уикипедия</strong>
+          <span>wikipedia.org</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>iCloud Tabs</h2>
+    </div>
+
+    <div class="searchbar">
+      <input type="text" placeholder="Search or enter website" />
+    </div>
+  </body>
+</html
